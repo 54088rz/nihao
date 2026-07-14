@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+<head><meta charset="utf-8">
+<meta name="viewport" content="wide=device-width，initial-scale=1"/>
+<title>你好，我是龚俊波</title>
+</head>
+<body style="margin=0">
+<div  style="
+background-color: #f1f1f1;
+text-align: center;
+margin: 30px auto;
+padding: 15px;
+line-height: 1.7;
+">
+<img src="https://www.pexels.com/" width="80px"height="80px">
+</div>
+<div style=
+"margin:0 auto;
+max-width: 760ppx;
+padding: 15px;">
+<p>我是龚俊波</p>
+<p>我正在学编程</p>
+<p>我要自学成才</p>
+</div>
+<div  style="
+background-color: #f1f1f1;
+text-align: center;
+padding: 15px;
+margin= 30px auto;
+lline-height: 1.7;"
+
+
+<p>版权所有：@2026龚俊波个人网页
+</body>
+</html>
